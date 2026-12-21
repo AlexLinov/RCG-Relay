@@ -1,6 +1,6 @@
 # RCG-Relay
 
-![RCG-Relay banner](.github/rcg-relay.png)
+![RCG-Relay banner](banner/rcg-relay.png)
 
 NTLM relay through Remote Credential Guard (RCG) via TSSSP/RDPEAR - as a standalone Beacon Object File.
 
